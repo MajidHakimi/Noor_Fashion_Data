@@ -1,0 +1,89 @@
+[
+  {
+    "category_id": "CAT01",
+    "category_name": "Female Traditional",
+    "subcategories": [
+      "Abaya",
+      "Hijab",
+      "Sheyla"
+    ]
+  },
+  {
+    "category_id": "CAT02",
+    "category_name": "Male Traditional",
+    "subcategories": [
+      "Kandura"
+    ]
+  },
+  {
+    "category_id": "CAT03",
+    "category_name": "Female Fashion",
+    "subcategories": [
+      "Dress",
+      "Jeans",
+      "Jacket",
+      "T-Shirt"
+    ]
+  },
+  {
+    "category_id": "CAT04",
+    "category_name": "Male Fashion",
+    "subcategories": [
+      "Shirt",
+      "Jeans",
+      "Jacket",
+      "T-Shirt"
+    ]
+  },
+  {
+    "category_id": "CAT05",
+    "category_name": "Sportswear",
+    "subcategories": [
+      "Hoodie",
+      "Gymwear",
+      "Shoes"
+    ]
+  },
+  {
+    "category_id": "CAT06",
+    "category_name": "Female Accessories",
+    "subcategories": [
+      "Bag",
+      "Belt",
+      "Watch",
+      "Perfume"
+    ]
+  },
+  {
+    "category_id": "CAT07",
+    "category_name": "Male Accessories",
+    "subcategories": [
+      "Wallet",
+      "Belt",
+      "Watch",
+      "Perfume"
+    ]
+  },
+  {
+    "category_id": "CAT08",
+    "category_name": "Kids Wear",
+    "subcategories": [
+      "Abaya",
+      "Kandura",
+      "T-Shirt",
+      "Jeans",
+      "Shoes",
+      "Hoodie"
+    ]
+  },
+  {
+    "category_id": "CAT09",
+    "category_name": "Accessories",
+    "subcategories": [
+      "Bag",
+      "Watch",
+      "Sunglasses",
+      "Perfume"
+    ]
+  }
+]

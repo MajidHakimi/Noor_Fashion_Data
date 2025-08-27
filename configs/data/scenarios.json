@@ -1,0 +1,24 @@
+[
+  {
+    "scenario_name": "Normal",
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "spend_multiplier_all": 1.0,
+    "ctr_multiplier": 1.0
+  },
+  {
+    "scenario_name": "Ramadan Boost",
+    "start_date": "2025-03-01",
+    "end_date": "2025-04-05",
+    "spend_multiplier_meta": 3.0,
+    "spend_multiplier_google": 2.0, 
+    "ctr_multiplier": 1.2
+  },
+  {
+    "scenario_name": "White Friday Surge",
+    "start_date": "2025-11-15",
+    "end_date": "2025-11-30",
+    "spend_multiplier_all": 5.0,
+    "ctr_multiplier": 1.5
+  }
+]

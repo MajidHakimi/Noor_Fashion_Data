@@ -1,0 +1,11 @@
+city_id,city_name,emirate,population_2025,gdp_index,retail_index,expat_ratio
+CT01,Dubai,Dubai,3800000,125,130,0.88
+CT02,Abu Dhabi,Abu Dhabi,1750000,140,110,0.75
+CT03,Sharjah,Sharjah,1800000,85,95,0.70
+CT04,Ajman,Ajman,650000,70,80,0.72
+CT05,Al Ain,Abu Dhabi,750000,90,85,0.65
+CT06,Ras Al Khaimah,Ras Al Khaimah,500000,75,78,0.68
+CT07,Fujairah,Fujairah,350000,65,70,0.66
+CT08,Umm Al Quwain,Umm Al Quwain,120000,55,60,0.60
+CT09,Khor Fakkan,Sharjah,180000,60,65,0.62
+CT10,Dibba Al Fujairah,Fujairah,160000,58,63,0.64

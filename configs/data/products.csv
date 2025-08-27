@@ -1,0 +1,51 @@
+product_id,product_name,category,subcategory,price_usd,avg_margin_pct,brand,gender,target_age_group,active
+1,Abaya Classic Black,Female Traditional,Abaya,120,0.45,Noor,Female,25-40,1
+2,Abaya Modern Embroidered,Female Traditional,Abaya,180,0.50,Noor,Female,25-40,1
+3,Abaya Premium Designer,Female Traditional,Abaya,250,0.55,Noor,Female,25-45,1
+4,Abaya Everyday Wear,Female Traditional,Abaya,90,0.42,Noor,Female,20-35,1
+5,Kandura White Classic,Male Traditional,Kandura,90,0.40,Noor,Male,25-50,1
+6,Kandura Premium Linen,Male Traditional,Kandura,150,0.48,Noor,Male,25-50,1
+7,Kandura Modern Slim Fit,Male Traditional,Kandura,200,0.52,Noor,Male,20-40,1
+8,Kandura Everyday Wear,Male Traditional,Kandura,80,0.38,Noor,Male,25-45,1
+9,Hijab Chiffon,Female Traditional,Hijab,25,0.55,Noor,Female,18-35,1
+10,Hijab Silk,Female Traditional,Hijab,40,0.52,Noor,Female,18-35,1
+11,Hijab Premium Designer,Female Traditional,Hijab,70,0.50,Noor,Female,20-40,1
+12,Sheyla Classic,Female Traditional,Sheyla,20,0.53,Noor,Female,18-35,1
+13,Sheyla Embroidered,Female Traditional,Sheyla,35,0.50,Noor,Female,20-35,1
+14,Luxury Evening Dress,Female Fashion,Dress,250,0.55,Noor,Female,25-40,1
+15,Casual Summer Dress,Female Fashion,Dress,60,0.48,Noor,Female,20-35,1
+16,Office Formal Dress,Female Fashion,Dress,120,0.50,Noor,Female,25-40,1
+17,Men Formal Shirt,Male Fashion,Shirt,45,0.42,Noor,Male,25-45,1
+18,Men Casual Shirt,Male Fashion,Shirt,35,0.40,Noor,Male,20-40,1
+19,Men Slim Fit Jeans,Male Fashion,Jeans,60,0.45,Noor,Male,20-35,1
+20,Women Slim Fit Jeans,Female Fashion,Jeans,65,0.47,Noor,Female,20-35,1
+21,Men Leather Jacket,Male Fashion,Jacket,180,0.50,Noor,Male,25-45,1
+22,Women Leather Jacket,Female Fashion,Jacket,200,0.52,Noor,Female,25-40,1
+23,Men Polo T-Shirt,Male Fashion,T-Shirt,30,0.42,Noor,Male,20-35,1
+24,Women Polo T-Shirt,Female Fashion,T-Shirt,28,0.43,Noor,Female,20-35,1
+25,Unisex Hoodie,Sportswear,Hoodie,55,0.40,Noor,Unisex,18-35,1
+26,Gym Training Set Male,Sportswear,Gymwear,80,0.45,Noor,Male,18-35,1
+27,Gym Training Set Female,Sportswear,Gymwear,85,0.46,Noor,Female,18-35,1
+28,Sports Sneakers Unisex,Sportswear,Shoes,75,0.42,Noor,Unisex,18-35,1
+29,Running Shoes Male,Sportswear,Shoes,95,0.40,Noor,Male,18-35,1
+30,Running Shoes Female,Sportswear,Shoes,95,0.40,Noor,Female,18-35,1
+31,Luxury Handbag,Female Accessories,Bag,300,0.55,Noor,Female,25-45,1
+32,Everyday Tote Bag,Female Accessories,Bag,70,0.48,Noor,Female,20-40,1
+33,Evening Clutch,Female Accessories,Bag,120,0.52,Noor,Female,25-40,1
+34,Men Leather Wallet,Male Accessories,Wallet,45,0.50,Noor,Male,20-45,1
+35,Men Leather Belt,Male Accessories,Belt,35,0.48,Noor,Male,20-45,1
+36,Women Leather Belt,Female Accessories,Belt,38,0.47,Noor,Female,20-45,1
+37,Smart Watch Unisex,Accessories,Watch,150,0.40,Noor,Unisex,20-40,1
+38,Luxury Gold Watch,Male Accessories,Watch,500,0.55,Noor,Male,25-50,1
+39,Luxury Diamond Watch,Female Accessories,Watch,800,0.58,Noor,Female,25-45,1
+40,Perfume Oud Premium,Accessories,Perfume,220,0.52,Noor,Unisex,25-50,1
+41,Perfume Floral,Female Accessories,Perfume,95,0.50,Noor,Female,20-40,1
+42,Perfume Citrus Fresh,Male Accessories,Perfume,90,0.48,Noor,Male,20-40,1
+43,Kids Traditional Abaya,Kids Wear,Abaya,70,0.45,Noor,Female,8-15,1
+44,Kids Kandura White,Kids Wear,Kandura,65,0.42,Noor,Male,8-15,1
+45,Kids Casual T-Shirt,Kids Wear,T-Shirt,20,0.40,Noor,Unisex,8-15,1
+46,Kids Jeans,Kids Wear,Jeans,30,0.42,Noor,Unisex,8-15,1
+47,Kids Sports Sneakers,Kids Wear,Shoes,45,0.38,Noor,Unisex,8-15,1
+48,Kids Hoodie,Kids Wear,Hoodie,35,0.40,Noor,Unisex,8-15,1
+49,Travel Backpack,Accessories,Bag,110,0.45,Noor,Unisex,18-40,1
+50,Luxury Sunglasses Unisex,Accessories,Sunglasses,250,0.50,Noor,Unisex,20-40,1

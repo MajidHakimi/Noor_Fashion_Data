@@ -1,0 +1,78 @@
+# ===============================
+# Noor Fashion Data Pipeline Params
+# ===============================
+project:
+  name: "NoorFashionDataPipeline"
+  version: "2.1"
+  author: "Your Name"
+  description: "Synthetic data generator for Power BI dashboards and scenario simulation."
+
+run:
+  seed: 2025                        # مقدار seed برای تکرارپذیری
+  date_start: "2025-01-01"          # تاریخ شروع داده‌ها
+  date_end: "2025-12-31"            # تاریخ پایان داده‌ها  
+  prototype_months: [2, 4, 11]       # ماه‌های نمونه‌سازی (Feb = Normal, Apr = Ramadan)
+
+entities:
+  num_products: 50                  # تعداد محصولات
+  num_customers: 15000              # تعداد مشتریان
+  num_channels: 7                   # تعداد کانال‌های بازاریابی
+  num_campaigns: 15                 # تعداد کمپین‌ها
+
+data_paths:                         # مسیر فایل‌های ورودی CSV/JSON
+  channels: "configs/data/channels.csv"
+  campaigns: "configs/data/campaigns.csv"
+  products: "configs/data/products.csv"
+  categories: "configs/data/categories.json"
+  cities: "configs/data/cities.csv"
+  scenarios: "configs/data/scenarios.json"
+  noise_rules: "configs/data/noise_rules.json"
+  overheads: "configs/data/overheads.csv"
+
+scenarios:                          # پارامترهای کلیدی سناریوها (بدون داده‌های بزرگ)
+  ramadan:
+    months: [4]
+    spend_multiplier_meta: 3.0
+    ctr_multiplier: 1.4
+    cvr_multiplier: 1.5
+  summer_dip:
+    months: [7, 8]
+    sales_multiplier: 0.8
+  tiktok_fail:
+    month: 8
+    cvr_fixed: 0.015
+  white_friday:
+    months: [11]
+    spend_multiplier_all: 5.0
+    cvr_multiplier: 1.2
+    cpc_uplift: 0.25
+
+noise:
+  enabled: true
+  amplitude_pct: 0.10               # ±10٪ نویز تصادفی
+
+overheads:
+  allocation_method: "by_spend"     # تخصیص هزینه‌های سربار: by_spend / by_revenue
+
+output:
+  data_raw_dir: "data/raw"          # مسیر ذخیره داده‌های خام
+  data_final_dir: "data/final"      # مسیر ذخیره داده‌های نهایی
+  save_csv: true
+  save_logs: true
+
+logging:
+  level: "INFO"
+  log_file: "logs/pipeline.log"
+  enable_mlflow: false
+
+qc:
+  enable_qc: true
+  qc_levels: ["macro", "micro"]
+
+attribution:
+  model: "single_touch"
+  single_touch_ratio: 0.8
+
+# ===============================
+# End of params.yaml
+# ===============================

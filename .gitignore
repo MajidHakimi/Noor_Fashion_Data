@@ -1,0 +1,16 @@
+# پوشه‌های سیستمی و موقتی
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# فایل‌های log
+*.log
+
+# داده‌های تولیدشده یا خیلی حجیم
+data/final/
+data/base/
+
+# بکاپ‌ها
+*.bak
+*backup*.py
