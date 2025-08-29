@@ -1,11 +1,11 @@
 overhead_id,category,description,monthly_cost_usd,allocation_method
-OH001,Rent,Office & warehouse space in Dubai,25000,fixed
-OH002,Utilities,Electricity, water, cooling (UAE climate),5000,fixed
-OH003,Salaries_Admin,HR, finance, and admin staff,40000,fixed
-OH004,IT_Infrastructure,Cloud services, software licenses,8000,by_spend
-OH005,Logistics_Overhead,3PL contracts, customs, warehousing fees,12000,by_sales
-OH006,Marketing_Tools,SaaS tools (Meta Ads Manager, analytics),6000,by_campaigns
-OH007,Customer_Service,Call center & WhatsApp support (bilingual),15000,by_sales
-OH008,Legal_Compliance,Trade licenses, VAT compliance, consultants,7000,fixed
-OH009,Insurance,Staff health insurance & business policies,9000,fixed
-OH010,Miscellaneous,Travel, team events, office supplies,4000,random
+OH001,Rent,"Office & warehouse space in Dubai",25000,fixed
+OH002,Utilities,"Electricity, water, cooling (UAE climate)",5000,fixed
+OH003,Salaries_Admin,"HR, finance, and admin staff",40000,fixed
+OH004,IT_Infrastructure,"Cloud services, software licenses",8000,by_spend
+OH005,Logistics_Overhead,"3PL contracts, customs, warehousing fees",12000,by_sales
+OH006,Marketing_Tools,"SaaS tools (Meta Ads Manager, analytics)",6000,by_campaigns
+OH007,Customer_Service,"Call center & WhatsApp support (bilingual)",15000,by_sales
+OH008,Legal_Compliance,"Trade licenses, VAT compliance, consultants",7000,fixed
+OH009,Insurance,"Staff health insurance & business policies",9000,fixed
+OH010,Miscellaneous,"Travel, team events, office supplies",4000,random
