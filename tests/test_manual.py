@@ -3,7 +3,7 @@ import sys
 import os
 import pandas as pd
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
-from src.generate_fact import apply_scenario_and_noise
+from archive.generate_fact import apply_scenario_and_noise
 
 scenarios = [
     {

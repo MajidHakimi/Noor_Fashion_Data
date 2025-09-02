@@ -1,6 +1,23 @@
 {
-  "spend_noise": {"amplitude_pct": 0.0},
-  "ctr_noise": {"bounded_noise_min": 0.0, "bounded_noise_max": 0.0},
-  "impressions_noise": {"bounded_noise_min": 0.0, "bounded_noise_max": 0.0},
-  "clicks_noise": {"bounded_noise_min": 0.0, "bounded_noise_max": 0.0}
+  "spend_noise": {
+    "amplitude_pct": 0.10
+  },
+  "ctr_noise": {
+    "bounded_noise_min": -0.002,
+    "bounded_noise_max": 0.002
+  },
+  "cvr_noise": {
+    "bounded_noise_min": -0.003,
+    "bounded_noise_max": 0.003
+  },
+  "impressions_noise": {
+    "amplitude_pct": 0.05
+  },
+  "clicks_noise": {
+    "amplitude_pct": 0.05
+  },
+  "sales_noise": {
+    "weekend_spike": 1.15,
+    "amplitude_pct": 0.20
+  }
 }
